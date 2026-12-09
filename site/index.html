@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>法案ナビ — 国会で決まった法律を、やさしく</title>
+<meta name="description" content="国会で成立した法律を、誰にでもわかる言葉で解説します。何が変わる？誰に関係ある？賛成・反対はどこ？">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#">法案ナビ</a>
+    <p class="tagline">国会で決まった法律を、やさしく。</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="list-view">
+    <div class="intro">
+      <h1 id="session-heading">成立した法律</h1>
+      <p class="muted" id="updated"></p>
+    </div>
+
+    <div class="filters" role="group" aria-label="しぼりこみ">
+      <div class="chips" id="closeness-chips"></div>
+      <div class="chips" id="category-chips"></div>
+    </div>
+
+    <ol class="cards" id="cards"></ol>
+    <p class="empty muted" id="empty" hidden>この条件に当てはまる法律はありません。</p>
+  </section>
+
+  <article id="detail-view" hidden></article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>解説はAI（Claude）が、衆議院の議案情報・法案本文・国会会議録をもとに作成しています。まちがいがあるかもしれないので、大事なことは各ページの「元の資料」で確かめてください。</p>
+    <p>データ: <a href="https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/menu.htm" target="_blank" rel="noopener">衆議院 議案情報</a> ／ <a href="https://kokkai.ndl.go.jp/" target="_blank" rel="noopener">国会会議録検索システム</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
