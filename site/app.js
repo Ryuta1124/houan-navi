@@ -176,10 +176,20 @@
       const res = await fetch("data/bills.json", { cache: "no-cache" });
       const data = await res.json();
       state.bills = data.bills;
+      const pending = data.pending || [];
+      const total = data.bills.length + pending.length;
       const sessions = [...new Set(data.bills.map((b) => b.session))];
       $("#session-heading").textContent = sessions.length === 1
-        ? `第${sessions[0]}回国会で成立した法律（${data.bills.length}本）`
-        : `成立した法律（${data.bills.length}本）`;
+        ? `第${sessions[0]}回国会で成立した法律（${total}本）`
+        : `成立した法律（${total}本）`;
+      if (pending.length) {
+        $("#pending-summary").textContent = `このうち${pending.length}本は解説を準備中です`;
+        $("#pending-list").innerHTML = pending.map((p) => {
+          const name = p.keika ? `<a href="${esc(p.keika)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title);
+          return `<li>${name}<span class="muted">（${esc(fmtDate(p.enacted))} 成立）</span></li>`;
+        }).join("");
+        $("#pending").hidden = false;
+      }
       $("#updated").textContent = `最終更新: ${data.updated}（日本時間）`;
     } catch (e) {
       $("#updated").textContent = "データを読み込めませんでした。";

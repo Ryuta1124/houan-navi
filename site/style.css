@@ -137,3 +137,8 @@ dl.glossary dd { margin: 0 0 4px; color: var(--muted); }
 
 .site-footer { border-top: 1px solid var(--line); background: var(--surface); font-size: .82rem; color: var(--muted); padding: 18px 0 30px; }
 .site-footer p { margin: 6px 0; }
+
+/* 解説がまだの法律 */
+.pending { margin-top: 10px; font-size: .92rem; }
+.pending summary { cursor: pointer; }
+.pending ul { margin: 8px 0 0; padding-left: 1.3em; }
