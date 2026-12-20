@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 06:48",
+ "updated": "2026-12-21 08:55",
  "bills": [
   {
    "id": "222-kakuho-222-20",
@@ -28,7 +28,17 @@
    "sources": {
     "keika": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE36F2.htm",
     "honbun": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/g22209020.htm",
-    "minutes": []
+    "minutes": [
+     {
+      "role": "趣旨説明",
+      "date": "2026-11-10",
+      "house": "衆議院",
+      "meeting": "本会議",
+      "speaker": "小野田紀美",
+      "group": "自由民主党・無所属の会",
+      "url": "https://kokkai.ndl.go.jp/txt/122205254X00820261110/23"
+     }
+    ]
    },
    "short_title": "会社の「本当の支配者」も審査の対象に（関連法の調整）",
    "one_liner": "会社の実質的支配者を届け出る新しい法律に合わせて、建設業や警備業、銀行の本人確認などのルールをまとめて直します。",
@@ -114,7 +124,26 @@
    "sources": {
     "keika": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE36DE.htm",
     "honbun": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/g22209019.htm",
-    "minutes": []
+    "minutes": [
+     {
+      "role": "趣旨説明",
+      "date": "2026-11-10",
+      "house": "衆議院",
+      "meeting": "本会議",
+      "speaker": "小野田紀美",
+      "group": "自由民主党・無所属の会",
+      "url": "https://kokkai.ndl.go.jp/txt/122205254X00820261110/23"
+     },
+     {
+      "role": "賛成討論",
+      "date": "2026-11-10",
+      "house": "衆議院",
+      "meeting": "本会議",
+      "speaker": "川裕一郎",
+      "group": "参政党",
+      "url": "https://kokkai.ndl.go.jp/txt/122205254X00820261110/34"
+     }
+    ]
    },
    "short_title": "会社を「本当に動かしている人」を国に届け出",
    "one_liner": "会社のかげに隠れた悪用を防ぐため、会社などは実質的に支配している人の名前や住所を国に届け出ることになります。",
@@ -206,7 +235,17 @@
    "sources": {
     "keika": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE36CA.htm",
     "honbun": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/g22209018.htm",
-    "minutes": []
+    "minutes": [
+     {
+      "role": "趣旨説明",
+      "date": "2026-11-10",
+      "house": "衆議院",
+      "meeting": "本会議",
+      "speaker": "小野田紀美",
+      "group": "自由民主党・無所属の会",
+      "url": "https://kokkai.ndl.go.jp/txt/122205254X00820261110/23"
+     }
+    ]
    },
    "short_title": "重要施設や国境の島の土地、一部は売買が許可制に",
    "one_liner": "特に重要な防衛施設などの周りや、人の住んでいない国境の島の一部で、土地や建物を買うのに国の許可が必要になります。",
@@ -479,7 +518,17 @@
    "sources": {
     "keika": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE3866.htm",
     "honbun": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/g22205004.htm",
-    "minutes": []
+    "minutes": [
+     {
+      "role": "趣旨説明",
+      "date": "2026-11-25",
+      "house": "衆議院",
+      "meeting": "経済産業委員会",
+      "speaker": "岩田和親",
+      "group": "自由民主党・無所属の会",
+      "url": "https://kokkai.ndl.go.jp/txt/122204080X00820261125/118"
+     }
+    ]
    },
    "short_title": "「核融合」の研究と実用化を国の計画で進める",
    "one_liner": "太陽と同じ原理でエネルギーを生む「核融合」を早く使えるように、国が基本計画をつくって研究や産業を後押しします。",
@@ -547,7 +596,7 @@
    "enacted": "2026-12-09",
    "shu_passed": "2026-11-24",
    "san_passed": "2026-12-09",
-   "promulgated": null,
+   "promulgated": "2026-12-16",
    "attitude": "多数",
    "for": [
     "自由民主党・無所属の会",
@@ -564,7 +613,26 @@
    "sources": {
     "keika": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE351E.htm",
     "honbun": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/g22209013.htm",
-    "minutes": []
+    "minutes": [
+     {
+      "role": "趣旨説明",
+      "date": "2026-11-13",
+      "house": "衆議院",
+      "meeting": "経済産業委員会",
+      "speaker": "赤澤亮正",
+      "group": "自由民主党・無所属の会",
+      "url": "https://kokkai.ndl.go.jp/txt/122204080X00620261113/181"
+     },
+     {
+      "role": "賛成討論",
+      "date": "2026-11-20",
+      "house": "衆議院",
+      "meeting": "経済産業委員会",
+      "speaker": "小林修平",
+      "group": "チームみらい",
+      "url": "https://kokkai.ndl.go.jp/txt/122204080X00720261120/196"
+     }
+    ]
    },
    "short_title": "海外の石油や金属の確保を、国の機関がもっと後押し",
    "one_liner": "石油を船などで運ぶ事業への出資や、二酸化炭素を地下にためる事業への助成金など、国の機関ができる支援を増やします。",
@@ -630,7 +698,7 @@
    "enacted": "2026-12-09",
    "shu_passed": "2026-12-01",
    "san_passed": "2026-12-09",
-   "promulgated": null,
+   "promulgated": "2026-12-16",
    "attitude": "多数",
    "for": [
     "自由民主党・無所属の会",
@@ -746,6 +814,24 @@
       "speaker": "葉梨康弘",
       "group": "自由民主党・無所属の会",
       "url": "https://kokkai.ndl.go.jp/txt/122205254X00620261030/35"
+     },
+     {
+      "role": "賛成討論",
+      "date": "2026-11-10",
+      "house": "衆議院",
+      "meeting": "本会議",
+      "speaker": "原田直樹",
+      "group": "中道",
+      "url": "https://kokkai.ndl.go.jp/txt/122205254X00820261110/14"
+     },
+     {
+      "role": "賛成討論",
+      "date": "2026-11-10",
+      "house": "衆議院",
+      "meeting": "本会議",
+      "speaker": "高山聡史",
+      "group": "チームみらい",
+      "url": "https://kokkai.ndl.go.jp/txt/122205254X00820261110/18"
      },
      {
       "role": "質疑・意見",
@@ -1641,6 +1727,15 @@
      },
      {
       "role": "質疑・意見",
+      "date": "2026-11-11",
+      "house": "参議院",
+      "meeting": "本会議",
+      "speaker": "渡辺猛之",
+      "group": "自由民主党・無所属の会",
+      "url": "https://kokkai.ndl.go.jp/txt/122215254X00520261111/38"
+     },
+     {
+      "role": "質疑・意見",
       "date": "2026-11-10",
       "house": "参議院",
       "meeting": "内閣委員会",
@@ -1730,6 +1825,15 @@
       "speaker": "中司宏",
       "group": "日本維新の会",
       "url": "https://kokkai.ndl.go.jp/txt/122214889X00320261105/171"
+     },
+     {
+      "role": "質疑・意見",
+      "date": "2026-11-11",
+      "house": "参議院",
+      "meeting": "本会議",
+      "speaker": "渡辺猛之",
+      "group": "自由民主党・無所属の会",
+      "url": "https://kokkai.ndl.go.jp/txt/122215254X00520261111/38"
      }
     ]
    },
