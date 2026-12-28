@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 07:30",
+ "updated": "2026-12-28 09:21",
  "bills": [
   {
    "id": "222-kakuho-222-20",
@@ -11,7 +11,7 @@
    "enacted": "2026-12-11",
    "shu_passed": "2026-11-24",
    "san_passed": "2026-12-11",
-   "promulgated": null,
+   "promulgated": "2026-12-18",
    "attitude": "多数",
    "for": [
     "自由民主党・無所属の会",
@@ -107,7 +107,7 @@
    "enacted": "2026-12-11",
    "shu_passed": "2026-11-24",
    "san_passed": "2026-12-11",
-   "promulgated": null,
+   "promulgated": "2026-12-18",
    "attitude": "多数",
    "for": [
     "自由民主党・無所属の会",
@@ -218,7 +218,7 @@
    "enacted": "2026-12-11",
    "shu_passed": "2026-11-24",
    "san_passed": "2026-12-11",
-   "promulgated": null,
+   "promulgated": "2026-12-18",
    "attitude": "多数",
    "for": [
     "自由民主党・無所属の会",
@@ -317,7 +317,7 @@
    "enacted": "2026-12-11",
    "shu_passed": "2026-10-30",
    "san_passed": "2026-12-11",
-   "promulgated": null,
+   "promulgated": "2026-12-18",
    "attitude": "全会一致",
    "for": [
     "自由民主党・無所属の会",
@@ -409,7 +409,7 @@
    "enacted": "2026-12-11",
    "shu_passed": "2026-11-26",
    "san_passed": "2026-12-11",
-   "promulgated": null,
+   "promulgated": "2026-12-18",
    "attitude": "全会一致",
    "for": [
     "自由民主党・無所属の会",
@@ -501,7 +501,7 @@
    "enacted": "2026-12-11",
    "shu_passed": "2026-11-26",
    "san_passed": "2026-12-11",
-   "promulgated": null,
+   "promulgated": "2026-12-18",
    "attitude": "多数",
    "for": [
     "自由民主党・無所属の会",
@@ -616,12 +616,12 @@
     "minutes": [
      {
       "role": "趣旨説明",
-      "date": "2026-11-13",
-      "house": "衆議院",
+      "date": "2026-12-03",
+      "house": "参議院",
       "meeting": "経済産業委員会",
       "speaker": "赤澤亮正",
       "group": "自由民主党・無所属の会",
-      "url": "https://kokkai.ndl.go.jp/txt/122204080X00620261113/181"
+      "url": "https://kokkai.ndl.go.jp/txt/122214080X00820261203/125"
      },
      {
       "role": "賛成討論",
@@ -808,12 +808,12 @@
     "minutes": [
      {
       "role": "趣旨説明",
-      "date": "2026-10-30",
-      "house": "衆議院",
+      "date": "2026-11-13",
+      "house": "参議院",
       "meeting": "本会議",
       "speaker": "葉梨康弘",
       "group": "自由民主党・無所属の会",
-      "url": "https://kokkai.ndl.go.jp/txt/122205254X00620261030/35"
+      "url": "https://kokkai.ndl.go.jp/txt/122215254X00620261113/3"
      },
      {
       "role": "賛成討論",
@@ -1207,6 +1207,15 @@
       "speaker": "奥田ふみよ",
       "group": "いのちの党",
       "url": "https://kokkai.ndl.go.jp/txt/122214006X00420261112/113"
+     },
+     {
+      "role": "質疑・意見",
+      "date": "2026-12-08",
+      "house": "参議院",
+      "meeting": "環境委員会",
+      "speaker": "尾辻朋実",
+      "group": "チームみらい・無所属の会",
+      "url": "https://kokkai.ndl.go.jp/txt/122214006X00520261208/72"
      },
      {
       "role": "質疑・意見",
